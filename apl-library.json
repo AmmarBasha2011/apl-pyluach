@@ -1,20 +1,20 @@
 {
-  "name": "pyluach",
-  "package": "pyluach",
-  "version": "1.0.0",
-  "title": "مكتبة pyluach — مكتبة pyluach للغة APL للغة APL",
-  "description": "مكتبة pyluach للغة APL. كلمات عربية للغة APL تلف حزمة pyluach.",
-  "entry": "pyluach_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyluach"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyluach"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyluach"
+ "name": "pyluach",
+ "package": "pyluach",
+ "version": "1.0.0",
+ "title": "مكتبة pyluach للغة APL",
+ "description": "مكتبة pyluach للغة APL. كلمات عربية للغة APL تلف حزمة pyluach.",
+ "entry": "pyluach_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyluach"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyluach"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyluach"
 }
