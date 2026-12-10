@@ -3,7 +3,7 @@
  "package": "pyluach",
  "version": "1.0.0",
  "title": "مكتبة pyluach للغة APL",
- "description": "مكتبة pyluach للغة APL. كلمات عربية للغة APL تلف حزمة pyluach.",
+ "description": "التقويم العبري وتواريخه بأسماء عربية: الأشهر والباراشا والتحويل.",
  "entry": "pyluach_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
